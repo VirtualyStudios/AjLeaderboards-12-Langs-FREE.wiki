@@ -11,6 +11,6 @@
 ---
 
 ### 🌐 **Useful Links**
-* 🐞 [Report an Issue](https://github.com/VirtualyStudios/zVoidchest/issues)
+* 🐞 [Report an Issue](https://github.com/VirtualyStudios/AjLeaderboards-12-Langs-FREE/issues)
 * 🛒 [BuiltByBit](https://builtbybit.com/members/zblackdemon.449710/)
 * 💬 [Discord: zblackdemon](https://discord.com/users/945050056283787295)
